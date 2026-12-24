@@ -155,3 +155,36 @@ button:disabled {
   0%, 80%, 100% { transform: scale(0); }
   40% { transform: scale(1); }
 }
+
+/* Added: header button, error bubbles, readable line breaks */
+header {
+  position: relative;
+}
+
+.clear-button {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: 1px solid #555;
+  color: #ccc;
+  border-radius: 8px;
+  padding: 0.3rem 0.8rem;
+  cursor: pointer;
+}
+
+.clear-button:hover {
+  border-color: var(--primary-color);
+  color: #fff;
+}
+
+.message-bubble {
+  white-space: pre-wrap;
+  text-align: left;
+}
+
+.message-bubble.error {
+  background: #5c1f1f;
+  border: 1px solid #a33;
+}
